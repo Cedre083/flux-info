@@ -2,6 +2,8 @@
 
 > Flux Info est un média pédagogique indépendant qui explique les flux de matière, d’énergie, d’information et de vivant reliant la Biosphère, les sociétés humaines et les technologies. Il propose des récits de vulgarisation, des références documentaires, des simulateurs et des quiz. Le site assume une approche sensible et narrative ; il ne se présente pas comme une revue académique.
 
+Flux Info est porté par l’Association Terre « sacrée », dont Cédric Mercier est le président. Cédric Mercier est autodidacte et sans rattachement universitaire ou autre affiliation académique. Le projet relève de la documentation, de la médiation scientifique et de la vulgarisation indépendantes.
+
 ## Positionnement
 
 Flux Info distingue les ressources institutionnelles, les publications scientifiques et les interprétations éditoriales. Les affirmations factuelles importantes sont accompagnées de références lorsque cela est pertinent.

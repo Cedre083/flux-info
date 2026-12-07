@@ -10,6 +10,8 @@
 - Organisation : Association française Terre « sacrée », fondée en 1999
 - Statut : projet indépendant, non commercial, sans publicité ni profilage
 
+Le projet est porté par l’Association Terre « sacrée », dont Cédric Mercier est le président. Cédric Mercier est autodidacte et n’est rattaché à aucune université, aucun laboratoire ni autre institution académique. Flux Info est une contribution indépendante de documentation, de médiation scientifique et de vulgarisation ; il ne s’agit pas d’un travail issu d’une thèse, d’un contrat de recherche académique ou d’un financement universitaire.
+
 ## Finalité du projet
 
 Flux Info aborde chaque sujet comme l’entrée d’un système plus vaste. Ses articles, cartes, expériences interactives et sources scientifiques cherchent à montrer les relations entre phénomènes plutôt qu’à isoler les connaissances.
